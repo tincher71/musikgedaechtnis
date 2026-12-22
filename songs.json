@@ -1,0 +1,730 @@
+[
+  {
+    "id": "song-001",
+    "year": 1970,
+    "artist": "Elton John",
+    "title": "Your Song",
+    "spotifyUrl": "https://open.spotify.com/search/Elton%20John%20Your%20Song"
+  },
+  {
+    "id": "song-002",
+    "year": 1970,
+    "artist": "Jimmy Cliff",
+    "title": "You Can Get It If You Really Want",
+    "spotifyUrl": "https://open.spotify.com/search/Jimmy%20Cliff%20You%20Can%20Get%20It%20If%20You%20Really%20Want"
+  },
+  {
+    "id": "song-003",
+    "year": 1970,
+    "artist": "Mungo Jerry",
+    "title": "In the Summertime",
+    "spotifyUrl": "https://open.spotify.com/search/Mungo%20Jerry%20In%20the%20Summertime"
+  },
+  {
+    "id": "song-004",
+    "year": 1970,
+    "artist": "The Kinks",
+    "title": "Lola",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Kinks%20Lola"
+  },
+  {
+    "id": "song-005",
+    "year": 1970,
+    "artist": "Wencke Myhre",
+    "title": "Er hat ein knallrotes Gummiboot",
+    "spotifyUrl": "https://open.spotify.com/search/Wencke%20Myhre%20Er%20hat%20ein%20knallrotes%20Gummiboot"
+  },
+  {
+    "id": "song-006",
+    "year": 1971,
+    "artist": "Creedence Clearwater Revival",
+    "title": "Have You Ever Seen The Rain",
+    "spotifyUrl": "https://open.spotify.com/search/Creedence%20Clearwater%20Revival%20Have%20You%20Ever%20Seen%20The%20Rain"
+  },
+  {
+    "id": "song-007",
+    "year": 1971,
+    "artist": "Tom Jones",
+    "title": "She's A Lady",
+    "spotifyUrl": "https://open.spotify.com/search/Tom%20Jones%20She's%20A%20Lady"
+  },
+  {
+    "id": "song-008",
+    "year": 1972,
+    "artist": "Carly Simon",
+    "title": "You're So Vain",
+    "spotifyUrl": "https://open.spotify.com/search/Carly%20Simon%20You're%20So%20Vain"
+  },
+  {
+    "id": "song-009",
+    "year": 1972,
+    "artist": "Jürgen Marcus",
+    "title": "Eine neue Liebe ist wie ein neues Leben",
+    "spotifyUrl": "https://open.spotify.com/search/J%C3%BCrgen%20Marcus%20Eine%20neue%20Liebe%20ist%20wie%20ein%20neues%20Leben"
+  },
+  {
+    "id": "song-010",
+    "year": 1973,
+    "artist": "Billy Joel",
+    "title": "Piano Man",
+    "spotifyUrl": "https://open.spotify.com/search/Billy%20Joel%20Piano%20Man"
+  },
+  {
+    "id": "song-011",
+    "year": 1973,
+    "artist": "Dolly Parton",
+    "title": "Jolene",
+    "spotifyUrl": "https://open.spotify.com/search/Dolly%20Parton%20Jolene"
+  },
+  {
+    "id": "song-012",
+    "year": 1974,
+    "artist": "ABBA",
+    "title": "Waterloo",
+    "spotifyUrl": "https://open.spotify.com/search/ABBA%20Waterloo"
+  },
+  {
+    "id": "song-013",
+    "year": 1974,
+    "artist": "Billy Swan",
+    "title": "I Can Help",
+    "spotifyUrl": "https://open.spotify.com/search/Billy%20Swan%20I%20Can%20Help"
+  },
+  {
+    "id": "song-014",
+    "year": 1974,
+    "artist": "Bob Marley & The Wailers",
+    "title": "No Woman No Cry",
+    "spotifyUrl": "https://open.spotify.com/search/Bob%20Marley%20%26%20The%20Wailers%20No%20Woman%20No%20Cry"
+  },
+  {
+    "id": "song-015",
+    "year": 1974,
+    "artist": "Kraftwerk",
+    "title": "Autobahn",
+    "spotifyUrl": "https://open.spotify.com/search/Kraftwerk%20Autobahn"
+  },
+  {
+    "id": "song-016",
+    "year": 1974,
+    "artist": "Lynyrd Skynyrd",
+    "title": "Sweet Home Alabama",
+    "spotifyUrl": "https://open.spotify.com/search/Lynyrd%20Skynyrd%20Sweet%20Home%20Alabama"
+  },
+  {
+    "id": "song-017",
+    "year": 1974,
+    "artist": "Michael Holm",
+    "title": "Tränen lügen nicht",
+    "spotifyUrl": "https://open.spotify.com/search/Michael%20Holm%20Tr%C3%A4nen%20l%C3%BCgen%20nicht"
+  },
+  {
+    "id": "song-018",
+    "year": 1974,
+    "artist": "Reinhard Mey",
+    "title": "Über den Wolken",
+    "spotifyUrl": "https://open.spotify.com/search/Reinhard%20Mey%20%C3%9Cber%20den%20Wolken"
+  },
+  {
+    "id": "song-019",
+    "year": 1975,
+    "artist": "Frankie Valli & The Four Seasons",
+    "title": "December, 1963 (Oh What a Night!)",
+    "spotifyUrl": "https://open.spotify.com/search/Frankie%20Valli%20%26%20The%20Four%20Seasons%20December%2C%201963%20(Oh%20What%20a%20Night!)"
+  },
+  {
+    "id": "song-020",
+    "year": 1975,
+    "artist": "Rudi Carrell",
+    "title": "Wann wird's mal wieder richtig Sommer",
+    "spotifyUrl": "https://open.spotify.com/search/Rudi%20Carrell%20Wann%20wird's%20mal%20wieder%20richtig%20Sommer"
+  },
+  {
+    "id": "song-021",
+    "year": 1975,
+    "artist": "Van McCoy & The Soul City Symphony",
+    "title": "The Hustle",
+    "spotifyUrl": "https://open.spotify.com/search/Van%20McCoy%20%26%20The%20Soul%20City%20Symphony%20The%20Hustle"
+  },
+  {
+    "id": "song-022",
+    "year": 1976,
+    "artist": "Boston",
+    "title": "More Than a Feeling",
+    "spotifyUrl": "https://open.spotify.com/search/Boston%20More%20Than%20a%20Feeling"
+  },
+  {
+    "id": "song-023",
+    "year": 1976,
+    "artist": "Bryan Ferry",
+    "title": "Let's Stick Together",
+    "spotifyUrl": "https://open.spotify.com/search/Bryan%20Ferry%20Let's%20Stick%20Together"
+  },
+  {
+    "id": "song-024",
+    "year": 1976,
+    "artist": "Chicago",
+    "title": "If You Leave Me Now",
+    "spotifyUrl": "https://open.spotify.com/search/Chicago%20If%20You%20Leave%20Me%20Now"
+  },
+  {
+    "id": "song-025",
+    "year": 1976,
+    "artist": "Jürgen Drews",
+    "title": "Ein Bett Im Kornfeld",
+    "spotifyUrl": "https://open.spotify.com/search/J%C3%BCrgen%20Drews%20Ein%20Bett%20Im%20Kornfeld"
+  },
+  {
+    "id": "song-026",
+    "year": 1976,
+    "artist": "The Trammps",
+    "title": "Disco Inferno",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Trammps%20Disco%20Inferno"
+  },
+  {
+    "id": "song-027",
+    "year": 1976,
+    "artist": "Thelma Houston",
+    "title": "Don't Leave Me This Way",
+    "spotifyUrl": "https://open.spotify.com/search/Thelma%20Houston%20Don't%20Leave%20Me%20This%20Way"
+  },
+  {
+    "id": "song-028",
+    "year": 1977,
+    "artist": "Bonnie Tyler",
+    "title": "It's a Heartache",
+    "spotifyUrl": "https://open.spotify.com/search/Bonnie%20Tyler%20It's%20a%20Heartache"
+  },
+  {
+    "id": "song-029",
+    "year": 1977,
+    "artist": "Commodores",
+    "title": "Easy",
+    "spotifyUrl": "https://open.spotify.com/search/Commodores%20Easy"
+  },
+  {
+    "id": "song-030",
+    "year": 1977,
+    "artist": "Leo Sayer",
+    "title": "When I Need You",
+    "spotifyUrl": "https://open.spotify.com/search/Leo%20Sayer%20When%20I%20Need%20You"
+  },
+  {
+    "id": "song-031",
+    "year": 1977,
+    "artist": "Linda Ronstadt",
+    "title": "Blue Bayou",
+    "spotifyUrl": "https://open.spotify.com/search/Linda%20Ronstadt%20Blue%20Bayou"
+  },
+  {
+    "id": "song-032",
+    "year": 1977,
+    "artist": "Plastic Bertrand",
+    "title": "Ça plane pour moi",
+    "spotifyUrl": "https://open.spotify.com/search/Plastic%20Bertrand%20%C3%87a%20plane%20pour%20moi"
+  },
+  {
+    "id": "song-033",
+    "year": 1978,
+    "artist": "Chic",
+    "title": "Le Freak",
+    "spotifyUrl": "https://open.spotify.com/search/Chic%20Le%20Freak"
+  },
+  {
+    "id": "song-034",
+    "year": 1978,
+    "artist": "Karat",
+    "title": "Über sieben Brücken musst du gehn",
+    "spotifyUrl": "https://open.spotify.com/search/Karat%20%C3%9Cber%20sieben%20Br%C3%BCcken%20musst%20du%20gehn"
+  },
+  {
+    "id": "song-035",
+    "year": 1978,
+    "artist": "Meat Loaf",
+    "title": "Paradise By the Dashboard Light",
+    "spotifyUrl": "https://open.spotify.com/search/Meat%20Loaf%20Paradise%20By%20the%20Dashboard%20Light"
+  },
+  {
+    "id": "song-036",
+    "year": 1978,
+    "artist": "Patrick Hernandez",
+    "title": "Born to Be Alive",
+    "spotifyUrl": "https://open.spotify.com/search/Patrick%20Hernandez%20Born%20to%20Be%20Alive"
+  },
+  {
+    "id": "song-037",
+    "year": 1978,
+    "artist": "Sylvester",
+    "title": "You Make Me Feel (Mighty Real)",
+    "spotifyUrl": "https://open.spotify.com/search/Sylvester%20You%20Make%20Me%20Feel%20(Mighty%20Real)"
+  },
+  {
+    "id": "song-038",
+    "year": 1979,
+    "artist": "Amii Stewart",
+    "title": "Knock On Wood",
+    "spotifyUrl": "https://open.spotify.com/search/Amii%20Stewart%20Knock%20On%20Wood"
+  },
+  {
+    "id": "song-039",
+    "year": 1979,
+    "artist": "Dschinghis Khan",
+    "title": "Moskau",
+    "spotifyUrl": "https://open.spotify.com/search/Dschinghis%20Khan%20Moskau"
+  },
+  {
+    "id": "song-040",
+    "year": 1979,
+    "artist": "Rupert Holmes",
+    "title": "Escape (The Pina Colada Song)",
+    "spotifyUrl": "https://open.spotify.com/search/Rupert%20Holmes%20Escape%20(The%20Pina%20Colada%20Song)"
+  },
+  {
+    "id": "song-041",
+    "year": 1979,
+    "artist": "Sister Sledge",
+    "title": "We Are Family",
+    "spotifyUrl": "https://open.spotify.com/search/Sister%20Sledge%20We%20Are%20Family"
+  },
+  {
+    "id": "song-042",
+    "year": 1980,
+    "artist": "Diana Ross",
+    "title": "Upside Down",
+    "spotifyUrl": "https://open.spotify.com/search/Diana%20Ross%20Upside%20Down"
+  },
+  {
+    "id": "song-043",
+    "year": 1980,
+    "artist": "Kool & The Gang",
+    "title": "Celebration",
+    "spotifyUrl": "https://open.spotify.com/search/Kool%20%26%20The%20Gang%20Celebration"
+  },
+  {
+    "id": "song-044",
+    "year": 1981,
+    "artist": "Journey",
+    "title": "Don't Stop Believin'",
+    "spotifyUrl": "https://open.spotify.com/search/Journey%20Don't%20Stop%20Believin'"
+  },
+  {
+    "id": "song-045",
+    "year": 1981,
+    "artist": "Kim Carnes",
+    "title": "Bette Davis Eyes",
+    "spotifyUrl": "https://open.spotify.com/search/Kim%20Carnes%20Bette%20Davis%20Eyes"
+  },
+  {
+    "id": "song-046",
+    "year": 1981,
+    "artist": "Queen, David Bowie",
+    "title": "Under Pressure",
+    "spotifyUrl": "https://open.spotify.com/search/Queen%2C%20David%20Bowie%20Under%20Pressure"
+  },
+  {
+    "id": "song-047",
+    "year": 1981,
+    "artist": "Rick James",
+    "title": "Super Freak",
+    "spotifyUrl": "https://open.spotify.com/search/Rick%20James%20Super%20Freak"
+  },
+  {
+    "id": "song-048",
+    "year": 1981,
+    "artist": "Spider Murphy Gang",
+    "title": "Skandal im Sperrbezirk",
+    "spotifyUrl": "https://open.spotify.com/search/Spider%20Murphy%20Gang%20Skandal%20im%20Sperrbezirk"
+  },
+  {
+    "id": "song-049",
+    "year": 1981,
+    "artist": "The Human League",
+    "title": "Don't You Want Me",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Human%20League%20Don't%20You%20Want%20Me"
+  },
+  {
+    "id": "song-050",
+    "year": 1981,
+    "artist": "The Rolling Stones",
+    "title": "Start Me Up",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Rolling%20Stones%20Start%20Me%20Up"
+  },
+  {
+    "id": "song-051",
+    "year": 1982,
+    "artist": "Billy Idol",
+    "title": "White Wedding",
+    "spotifyUrl": "https://open.spotify.com/search/Billy%20Idol%20White%20Wedding"
+  },
+  {
+    "id": "song-052",
+    "year": 1982,
+    "artist": "Daryl Hall & John Oates",
+    "title": "Maneater",
+    "spotifyUrl": "https://open.spotify.com/search/Daryl%20Hall%20%26%20John%20Oates%20Maneater"
+  },
+  {
+    "id": "song-053",
+    "year": 1982,
+    "artist": "KC & The Sunshine Band",
+    "title": "Give It Up",
+    "spotifyUrl": "https://open.spotify.com/search/KC%20%26%20The%20Sunshine%20Band%20Give%20It%20Up"
+  },
+  {
+    "id": "song-054",
+    "year": 1982,
+    "artist": "Markus",
+    "title": "Ich will Spass",
+    "spotifyUrl": "https://open.spotify.com/search/Markus%20Ich%20will%20Spass"
+  },
+  {
+    "id": "song-055",
+    "year": 1982,
+    "artist": "Peter Schilling",
+    "title": "Major Tom (völlig losgelöst)",
+    "spotifyUrl": "https://open.spotify.com/search/Peter%20Schilling%20Major%20Tom%20(v%C3%B6llig%20losgel%C3%B6st)"
+  },
+  {
+    "id": "song-056",
+    "year": 1982,
+    "artist": "TOTO",
+    "title": "Africa",
+    "spotifyUrl": "https://open.spotify.com/search/TOTO%20Africa"
+  },
+  {
+    "id": "song-057",
+    "year": 1982,
+    "artist": "Yazoo",
+    "title": "Don't Go",
+    "spotifyUrl": "https://open.spotify.com/search/Yazoo%20Don't%20Go"
+  },
+  {
+    "id": "song-058",
+    "year": 1983,
+    "artist": "Culture Club",
+    "title": "Karma Chameleon",
+    "spotifyUrl": "https://open.spotify.com/search/Culture%20Club%20Karma%20Chameleon"
+  },
+  {
+    "id": "song-059",
+    "year": 1983,
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made Of This)",
+    "spotifyUrl": "https://open.spotify.com/search/Eurythmics%20Sweet%20Dreams%20(Are%20Made%20Of%20This)"
+  },
+  {
+    "id": "song-060",
+    "year": 1983,
+    "artist": "Nena",
+    "title": "99 Luftballons",
+    "spotifyUrl": "https://open.spotify.com/search/Nena%2099%20Luftballons"
+  },
+  {
+    "id": "song-061",
+    "year": 1983,
+    "artist": "Rufus, Chaka Khan",
+    "title": "Ain't Nobody",
+    "spotifyUrl": "https://open.spotify.com/search/Rufus%2C%20Chaka%20Khan%20Ain't%20Nobody"
+  },
+  {
+    "id": "song-062",
+    "year": 1983,
+    "artist": "The Police",
+    "title": "Every Breath You Take",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Police%20Every%20Breath%20You%20Take"
+  },
+  {
+    "id": "song-063",
+    "year": 1983,
+    "artist": "Wolfgang Petry",
+    "title": "Wahnsinn",
+    "spotifyUrl": "https://open.spotify.com/search/Wolfgang%20Petry%20Wahnsinn"
+  },
+  {
+    "id": "song-064",
+    "year": 1984,
+    "artist": "Alphaville",
+    "title": "Forever Young",
+    "spotifyUrl": "https://open.spotify.com/search/Alphaville%20Forever%20Young"
+  },
+  {
+    "id": "song-065",
+    "year": 1984,
+    "artist": "Bronski Beat",
+    "title": "Smalltown Boy",
+    "spotifyUrl": "https://open.spotify.com/search/Bronski%20Beat%20Smalltown%20Boy"
+  },
+  {
+    "id": "song-066",
+    "year": 1984,
+    "artist": "Bruce Springsteen",
+    "title": "Dancing In the Dark",
+    "spotifyUrl": "https://open.spotify.com/search/Bruce%20Springsteen%20Dancing%20In%20the%20Dark"
+  },
+  {
+    "id": "song-067",
+    "year": 1984,
+    "artist": "Herbert Grönemeyer",
+    "title": "Männer",
+    "spotifyUrl": "https://open.spotify.com/search/Herbert%20Gr%C3%B6nemeyer%20M%C3%A4nner"
+  },
+  {
+    "id": "song-068",
+    "year": 1984,
+    "artist": "Klaus Lage",
+    "title": "1000 und 1 Nacht",
+    "spotifyUrl": "https://open.spotify.com/search/Klaus%20Lage%201000%20und%201%20Nacht"
+  },
+  {
+    "id": "song-069",
+    "year": 1984,
+    "artist": "Limahl",
+    "title": "Never Ending Story",
+    "spotifyUrl": "https://open.spotify.com/search/Limahl%20Never%20Ending%20Story"
+  },
+  {
+    "id": "song-070",
+    "year": 1984,
+    "artist": "Prince",
+    "title": "Purple Rain",
+    "spotifyUrl": "https://open.spotify.com/search/Prince%20Purple%20Rain"
+  },
+  {
+    "id": "song-071",
+    "year": 1985,
+    "artist": "Bryan Adams",
+    "title": "Heaven",
+    "spotifyUrl": "https://open.spotify.com/search/Bryan%20Adams%20Heaven"
+  },
+  {
+    "id": "song-072",
+    "year": 1985,
+    "artist": "Dire Straits",
+    "title": "Walk Of Life",
+    "spotifyUrl": "https://open.spotify.com/search/Dire%20Straits%20Walk%20Of%20Life"
+  },
+  {
+    "id": "song-073",
+    "year": 1985,
+    "artist": "Falco",
+    "title": "Rock Me Amadeus",
+    "spotifyUrl": "https://open.spotify.com/search/Falco%20Rock%20Me%20Amadeus"
+  },
+  {
+    "id": "song-074",
+    "year": 1985,
+    "artist": "Simply Red",
+    "title": "Holding Back the Years",
+    "spotifyUrl": "https://open.spotify.com/search/Simply%20Red%20Holding%20Back%20the%20Years"
+  },
+  {
+    "id": "song-075",
+    "year": 1985,
+    "artist": "Stevie Wonder",
+    "title": "Part-Time Lover",
+    "spotifyUrl": "https://open.spotify.com/search/Stevie%20Wonder%20Part-Time%20Lover"
+  },
+  {
+    "id": "song-076",
+    "year": 1986,
+    "artist": "Crowded House",
+    "title": "Don't Dream It's Over",
+    "spotifyUrl": "https://open.spotify.com/search/Crowded%20House%20Don't%20Dream%20It's%20Over"
+  },
+  {
+    "id": "song-077",
+    "year": 1986,
+    "artist": "Cyndi Lauper",
+    "title": "True Colors",
+    "spotifyUrl": "https://open.spotify.com/search/Cyndi%20Lauper%20True%20Colors"
+  },
+  {
+    "id": "song-078",
+    "year": 1986,
+    "artist": "Lionel Richie",
+    "title": "Dancing On The Ceiling",
+    "spotifyUrl": "https://open.spotify.com/search/Lionel%20Richie%20Dancing%20On%20The%20Ceiling"
+  },
+  {
+    "id": "song-079",
+    "year": 1986,
+    "artist": "Paul Simon",
+    "title": "You Can Call Me Al",
+    "spotifyUrl": "https://open.spotify.com/search/Paul%20Simon%20You%20Can%20Call%20Me%20Al"
+  },
+  {
+    "id": "song-080",
+    "year": 1986,
+    "artist": "Rio Reiser",
+    "title": "König von Deutschland",
+    "spotifyUrl": "https://open.spotify.com/search/Rio%20Reiser%20K%C3%B6nig%20von%20Deutschland"
+  },
+  {
+    "id": "song-081",
+    "year": 1986,
+    "artist": "The Bangles",
+    "title": "Manic Monday",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Bangles%20Manic%20Monday"
+  },
+  {
+    "id": "song-082",
+    "year": 1987,
+    "artist": "Bill Medley, Jennifer Warnes",
+    "title": "(I've Had) The Time of My Life",
+    "spotifyUrl": "https://open.spotify.com/search/Bill%20Medley%2C%20Jennifer%20Warnes%20(I've%20Had)%20The%20Time%20of%20My%20Life"
+  },
+  {
+    "id": "song-083",
+    "year": 1987,
+    "artist": "Eric Carmen",
+    "title": "Hungry Eyes",
+    "spotifyUrl": "https://open.spotify.com/search/Eric%20Carmen%20Hungry%20Eyes"
+  },
+  {
+    "id": "song-084",
+    "year": 1987,
+    "artist": "Fleetwood Mac",
+    "title": "Everywhere",
+    "spotifyUrl": "https://open.spotify.com/search/Fleetwood%20Mac%20Everywhere"
+  },
+  {
+    "id": "song-085",
+    "year": 1987,
+    "artist": "George Harrison",
+    "title": "Got My Mind Set On You",
+    "spotifyUrl": "https://open.spotify.com/search/George%20Harrison%20Got%20My%20Mind%20Set%20On%20You"
+  },
+  {
+    "id": "song-086",
+    "year": 1987,
+    "artist": "George Michael, Aretha Franklin",
+    "title": "I Knew You Were Waiting (For Me)",
+    "spotifyUrl": "https://open.spotify.com/search/George%20Michael%2C%20Aretha%20Franklin%20I%20Knew%20You%20Were%20Waiting%20(For%20Me)"
+  },
+  {
+    "id": "song-087",
+    "year": 1987,
+    "artist": "T'Pau",
+    "title": "China In Your Hand",
+    "spotifyUrl": "https://open.spotify.com/search/T'Pau%20China%20In%20Your%20Hand"
+  },
+  {
+    "id": "song-088",
+    "year": 1987,
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody (Who Loves Me)",
+    "spotifyUrl": "https://open.spotify.com/search/Whitney%20Houston%20I%20Wanna%20Dance%20with%20Somebody%20(Who%20Loves%20Me)"
+  },
+  {
+    "id": "song-089",
+    "year": 1988,
+    "artist": "Die Ärzte",
+    "title": "Westerland",
+    "spotifyUrl": "https://open.spotify.com/search/Die%20%C3%84rzte%20Westerland"
+  },
+  {
+    "id": "song-090",
+    "year": 1988,
+    "artist": "Eddy Grant",
+    "title": "Gimme Hope Jo'Anna",
+    "spotifyUrl": "https://open.spotify.com/search/Eddy%20Grant%20Gimme%20Hope%20Jo'Anna"
+  },
+  {
+    "id": "song-091",
+    "year": 1988,
+    "artist": "Enya",
+    "title": "Orinoco Flow",
+    "spotifyUrl": "https://open.spotify.com/search/Enya%20Orinoco%20Flow"
+  },
+  {
+    "id": "song-092",
+    "year": 1988,
+    "artist": "Fine Young Cannibals",
+    "title": "She Drives Me Crazy",
+    "spotifyUrl": "https://open.spotify.com/search/Fine%20Young%20Cannibals%20She%20Drives%20Me%20Crazy"
+  },
+  {
+    "id": "song-093",
+    "year": 1988,
+    "artist": "Guns N' Roses",
+    "title": "Sweet Child O' Mine",
+    "spotifyUrl": "https://open.spotify.com/search/Guns%20N'%20Roses%20Sweet%20Child%20O'%20Mine"
+  },
+  {
+    "id": "song-094",
+    "year": 1988,
+    "artist": "Mike + The Mechanics",
+    "title": "The Living Years",
+    "spotifyUrl": "https://open.spotify.com/search/Mike%20%2B%20The%20Mechanics%20The%20Living%20Years"
+  },
+  {
+    "id": "song-095",
+    "year": 1988,
+    "artist": "Tracy Chapman",
+    "title": "Fast Car",
+    "spotifyUrl": "https://open.spotify.com/search/Tracy%20Chapman%20Fast%20Car"
+  },
+  {
+    "id": "song-096",
+    "year": 1989,
+    "artist": "Gipsy Kings",
+    "title": "Volare (Nel Blu di Pinto di Blu)",
+    "spotifyUrl": "https://open.spotify.com/search/Gipsy%20Kings%20Volare%20(Nel%20Blu%20di%20Pinto%20di%20Blu)"
+  },
+  {
+    "id": "song-097",
+    "year": 1989,
+    "artist": "Kaoma",
+    "title": "Lambada",
+    "spotifyUrl": "https://open.spotify.com/search/Kaoma%20Lambada"
+  },
+  {
+    "id": "song-098",
+    "year": 1989,
+    "artist": "Richard Marx",
+    "title": "Right Here Waiting",
+    "spotifyUrl": "https://open.spotify.com/search/Richard%20Marx%20Right%20Here%20Waiting"
+  },
+  {
+    "id": "song-099",
+    "year": 1989,
+    "artist": "Tina Turner",
+    "title": "The Best",
+    "spotifyUrl": "https://open.spotify.com/search/Tina%20Turner%20The%20Best"
+  },
+  {
+    "id": "song-100",
+    "year": 1990,
+    "artist": "Matthias Reim",
+    "title": "Verdammt Ich lieb' dich",
+    "spotifyUrl": "https://open.spotify.com/search/Matthias%20Reim%20Verdammt%20Ich%20lieb'%20dich"
+  },
+  {
+    "id": "song-101",
+    "year": 1990,
+    "artist": "Sinéad O'Connor",
+    "title": "Nothing Compares 2 U",
+    "spotifyUrl": "https://open.spotify.com/search/Sin%C3%A9ad%20O'Connor%20Nothing%20Compares%202%20U"
+  },
+  {
+    "id": "song-102",
+    "year": 1990,
+    "artist": "Torfrock",
+    "title": "Beinhart",
+    "spotifyUrl": "https://open.spotify.com/search/Torfrock%20Beinhart"
+  },
+  {
+    "id": "song-103",
+    "year": 1990,
+    "artist": "Vanilla Ice",
+    "title": "Ice Ice Baby",
+    "spotifyUrl": "https://open.spotify.com/search/Vanilla%20Ice%20Ice%20Ice%20Baby"
+  },
+  {
+    "id": "song-104",
+    "year": 1990,
+    "artist": "Vaya Con Dios",
+    "title": "Nah Neh Nah",
+    "spotifyUrl": "https://open.spotify.com/search/Vaya%20Con%20Dios%20Nah%20Neh%20Nah"
+  }
+]

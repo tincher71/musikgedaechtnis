@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c29">
+  <meta name="description" content="Songs, Interpreten und Erscheinungsjahre lernen.">
+  <title>Musikgedächtnis | Dein Songtrainer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#quiz" aria-label="Musikgedächtnis – Quiz">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>Musikgedächtnis<small>Songtrainer</small></span>
+      </a>
+      <nav class="tabs" aria-label="Hauptnavigation">
+        <button class="tab active" data-tab="quiz" aria-current="page">Trainieren</button>
+        <button class="tab" data-tab="database">Songdatenbank</button>
+        <button class="tab" data-tab="statistics">Lernstand</button>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div id="storageWarning" class="notice warning" role="status" hidden>Dein Browser lässt keine lokale Speicherung zu. Änderungen und Lernfortschritt bleiben nur bis zum Schließen dieser Seite erhalten.</div>
+    <div id="error" class="notice warning" role="alert" hidden></div>
+
+    <section id="quiz" class="page" aria-labelledby="quizTitle">
+      <div class="page-heading">
+        <div><p class="eyebrow">MUSIK WISSEN · TRAINIEREN</p><h1 id="quizTitle">Kennst du den Song?</h1><p class="muted">Titel, Interpreten und Jahre im Gedächtnis behalten.</p></div>
+        <span id="songCount" class="library-count">– Songs</span>
+      </div>
+      <div class="dashboard">
+        <div class="main-column">
+          <div class="metric-strip">
+            <div><span class="metric-label">Richtig</span><strong id="roundCorrect">0</strong></div>
+            <div><span class="metric-label">Falsch</span><strong id="roundWrong">0</strong></div>
+            <div><span class="metric-label">Trefferquote</span><strong id="roundRate">–</strong></div>
+            <div><span class="metric-label">Serie</span><strong id="roundStreak">0</strong></div>
+          </div>
+          <article id="quizCard" class="quiz-card" aria-label="Aktuelle Quizfrage">
+            <div class="card-top">
+              <span class="question-type" id="questionType">Jahreszahl</span>
+              <span class="question-count" id="questionCount">Frage –</span>
+            </div>
+            <div class="progress-track"><div id="progressBar" class="progress-value"></div></div>
+            <div id="questionArea">
+              <p id="questionPrompt" class="prompt">Welches Jahr gehört zu diesem Song?</p>
+              <h2 id="questionMain" class="question-main">Songs werden geladen …</h2>
+              <p id="questionSub" class="question-sub"></p>
+              <div id="answers" class="answers"></div>
+              <form id="freeForm" class="free-form" hidden>
+                <label for="freeAnswer" class="sr-only">Deine Antwort</label>
+                <input id="freeAnswer" autocomplete="off" placeholder="Deine Antwort" required>
+                <button class="primary" type="submit">Prüfen</button>
+              </form>
+              <button id="revealBtn" class="primary full" hidden>Antwort aufdecken</button>
+              <div id="feedback" class="feedback" aria-live="polite" hidden>
+                <div id="feedbackMessage" class="feedback-message"></div>
+                <p id="feedbackDetail"></p>
+              </div>
+              <div id="selfGrade" class="self-grade" hidden>
+                <button id="gradeWrong" class="secondary danger">Noch nicht gewusst</button>
+                <button id="gradeCorrect" class="primary">Gewusst!</button>
+              </div>
+              <div class="card-actions">
+                <a id="spotifyQuiz" class="spotify-link" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="spotify-dot" aria-hidden="true">≋</span> <span>Auf Spotify anhören</span><span aria-hidden="true">↗</span></a>
+                <button id="skipBtn" class="text-btn" type="button" hidden>Überspringen</button>
+                <button id="nextBtn" class="primary" type="button" hidden>Weiter <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+            <div id="roundEnd" class="round-end" hidden>
+              <h2 id="roundEndTitle">Runde beendet!</h2>
+              <p id="roundEndMessage" class="muted"></p>
+              <div class="end-actions"><button id="continueBtn" class="primary">Neue Runde</button><button id="reviewBtn" class="secondary">Fehler wiederholen</button></div>
+            </div>
+          </article>
+          <p class="keyboard-hint">Tastatur: 1–4 für Auswahl · Enter für Weiter / Aufdecken</p>
+        </div>
+        <aside class="settings" aria-label="Trainingseinstellungen">
+          <div class="panel">
+            <h2>Training einstellen</h2>
+            <label for="mode">Was möchtest du lernen?</label>
+            <select id="mode">
+              <option value="year">Erscheinungsjahr</option><option value="artist">Interpret</option><option value="title">Songtitel</option><option value="mixed">Gemischt</option>
+            </select>
+            <label for="format">Antwortformat</label>
+            <select id="format"><option value="choice">Multiple Choice</option><option value="free">Freie Eingabe</option><option value="flash">Karteikarten</option></select>
+            <div class="field-pair">
+              <div><label for="yearMin">Von</label><input id="yearMin" type="number" step="1" min="1900" max="2100" value="1970"></div>
+              <div><label for="yearMax">Bis</label><input id="yearMax" type="number" step="1" min="1900" max="2100" value="1990"></div>
+            </div>
+            <label for="scope">Lernstoff</label>
+            <select id="scope"><option value="all">Alle Songs</option><option value="weak">Noch nicht sicher</option><option value="wrong">Letzte Antwort falsch</option></select>
+            <label for="roundLength">Fragen pro Runde</label>
+            <select id="roundLength"><option value="10">10 Fragen</option><option value="20">20 Fragen</option><option value="50">50 Fragen</option><option value="0">Dauertraining</option></select>
+            <p class="muted small" id="poolInfo">– verfügbare Songs</p>
+            <button id="restartBtn" class="secondary full">Neue Runde starten</button>
+          </div>
+          <div class="panel mastery-panel">
+            <h2>Dein Lernstand</h2>
+            <p><strong id="masteredCount">0</strong> von <span id="masteryTotal">–</span> Lernaufgaben sicher</p>
+            <div class="progress-track muted-track"><div id="masteryBar" class="progress-value"></div></div>
+            <p class="muted small">Zweimal hintereinander richtig = sicher. Falsche Antworten kommen häufiger dran.</p>
+            <button class="text-btn" data-tab="statistics">Statistik öffnen →</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="database" class="page" aria-labelledby="databaseTitle" hidden>
+      <div class="page-heading"><div><p class="eyebrow">MUSIK WISSEN · SAMMLUNG</p><h1 id="databaseTitle">Songdatenbank</h1><p class="muted">Deine Songs anzeigen, ergänzen und bearbeiten.</p></div><button id="addBtn" class="primary">+ Song hinzufügen</button></div>
+      <div class="panel database-toolbar">
+        <div class="search-wrap"><label class="sr-only" for="songSearch">Titel, Interpret oder Jahr suchen</label><input id="songSearch" type="search" placeholder="Titel, Interpret oder Jahr suchen …"></div>
+        <div class="toolbar-actions">
+          <label class="sr-only" for="sortSongs">Sortieren nach</label>
+          <select id="sortSongs"><option value="year">Jahr ↑</option><option value="yearDesc">Jahr ↓</option><option value="artist">Interpret A–Z</option><option value="title">Titel A–Z</option></select>
+          <button id="importBtn" class="secondary">JSON importieren</button>
+          <button id="exportBtn" class="secondary">JSON exportieren</button>
+          <input id="fileInput" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+      <div class="notice">Änderungen werden in diesem Browser gespeichert. Exportiere die Datenbank als JSON und ersetze die Datei <code>songs.json</code> in deinem GitHub-Repository, wenn andere Nutzer sie ebenfalls erhalten sollen.</div>
+      <div id="dbMessage" class="notice" role="status" hidden></div>
+      <div class="table-caption"><span id="dbCount">– Songs</span><button id="resetDb" class="text-btn subtle">Lokale Datenbankänderungen zurücksetzen</button></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Jahr</th><th>Interpret</th><th>Songtitel</th><th>Spotify</th><th>Aktionen</th></tr></thead>
+          <tbody id="songRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="statistics" class="page" aria-labelledby="statsTitle" hidden>
+      <div class="page-heading"><div><p class="eyebrow">MUSIK WISSEN · FORTSCHRITT</p><h1 id="statsTitle">Dein Lernstand</h1><p class="muted">Dein Fortschritt bleibt auf diesem Gerät erhalten.</p></div><button id="resetStats" class="secondary">Lernstand zurücksetzen</button></div>
+      <div class="metric-strip stats-metrics">
+        <div><span class="metric-label">Beantwortet</span><strong id="totalAnswers">0</strong></div>
+        <div><span class="metric-label">Richtig</span><strong id="totalCorrect">0</strong></div>
+        <div><span class="metric-label">Trefferquote</span><strong id="totalRate">–</strong></div>
+        <div><span class="metric-label">Sichere Aufgaben</span><strong id="totalMastered">0</strong></div>
+      </div>
+      <div class="panel stats-panel"><h2>Fortschritt nach Lernrichtung</h2><div id="modeStats"></div></div>
+      <div class="panel stats-panel"><div class="heading-row"><h2>Zu wiederholen</h2><button id="practiceErrors" class="primary">Fehler trainieren</button></div><p class="muted small">Lernaufgaben, die zuletzt falsch beantwortet wurden.</p><div id="errorRows"></div></div>
+    </section>
+  </main>
+
+  <dialog id="songDialog">
+    <form id="songForm">
+      <div class="heading-row"><h2 id="dialogTitle">Song hinzufügen</h2><button class="text-btn close-btn" type="button" id="cancelSong" aria-label="Schließen">×</button></div>
+      <input id="editId" type="hidden">
+      <label for="editArtist">Interpret</label><input id="editArtist" required maxlength="200" placeholder="z. B. David Bowie">
+      <label for="editTitle">Titel</label><input id="editTitle" required maxlength="250" placeholder="z. B. Heroes">
+      <label for="editYear">Erscheinungsjahr</label><input id="editYear" type="number" required min="1900" max="2100" step="1" placeholder="1977">
+      <label for="editSpotify">Spotify-Link (optional)</label><input id="editSpotify" type="url" placeholder="https://open.spotify.com/track/…">
+      <p class="muted small">Ohne Link wird automatisch eine Spotify-Suche für Titel und Interpret erstellt.</p>
+      <p id="dialogError" class="notice warning" role="alert" hidden></p>
+      <div class="dialog-actions"><button type="button" id="cancelSong2" class="secondary">Abbrechen</button><button class="primary" type="submit">Speichern</button></div>
+    </form>
+  </dialog>
+  <footer class="footer">Musikgedächtnis · Lokal gespeichert · Keine Anmeldung erforderlich</footer>
+</body>
+</html>
